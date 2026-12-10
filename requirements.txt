@@ -1,7 +1,4 @@
-numpy
-pandas
-matplotlib
-opencv-python
-tensorflow
-keras
-scikit-learn
+mediapipe==0.10.35
+numpy>=1.26
+tensorflow>=2.18
+scikit-learn>=1.5
